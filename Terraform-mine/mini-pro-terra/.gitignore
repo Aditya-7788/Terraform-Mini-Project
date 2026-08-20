@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+crash.*.log
+
+# Keys
+*.pem
+*.ppk
+
+# Env files
+.env
+.env.*
+
+# IDE
+.vscode/
